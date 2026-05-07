@@ -1,0 +1,18 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "address": "123 Main Street, Bangalore, India",
+  "email": "john.doe.test@example.com",
+  "phone": "9876543210",
+  "gender": "Male",
+  "hobbies": ["Cricket", "Movies"],
+  "languages": ["English", "Japanese"],
+  "skills": "Java",
+  "country": "India",
+  "selectCountry": "Australia",
+  "birthYear": "1990",
+  "birthMonth": "May",
+  "birthDay": "10",
+  "password": "Password123",
+  "confirmPassword": "Password123"
+}

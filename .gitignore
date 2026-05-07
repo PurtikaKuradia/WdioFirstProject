@@ -1,0 +1,11 @@
+node_modules/
+allure-results/
+allure-report/
+version.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+test-results/
+reports/
+*.log
+*.tmp

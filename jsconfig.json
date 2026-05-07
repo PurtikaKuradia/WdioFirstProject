@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Node",
+        "allowSyntheticDefaultImports": true,
+        "ignoreDeprecations": "6.0",
+       "baseUrl": ".",
+        "types": [
+            "node",
+            "webdriverio",
+            "@wdio/globals/types",
+            "@wdio/mocha-framework"
+        ]
+    },
+    "include": [
+        "./**/*.js",
+        "./**/*.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}
